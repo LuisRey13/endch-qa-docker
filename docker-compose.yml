@@ -7,6 +7,6 @@ services:
     volumes:
       - ./data:/app/data
     environment:
-      ADMIN_USER: ${ADMIN_USER:-1123581321LRlg}
-      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Debes definir ADMIN_PASSWORD en el archivo .env}
+      - ADMIN_USER=1123581321LRlg
+      - ADMIN_PASSWORD=11235813LRlg
     restart: unless-stopped
