@@ -1,0 +1,12 @@
+services:
+  endch-qa:
+    build: .
+    container_name: endch-qa
+    ports:
+      - "3339:3339"
+    volumes:
+      - ./data:/app/data
+    environment:
+      ADMIN_USER: ${ADMIN_USER:-1123581321LRlg}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Debes definir ADMIN_PASSWORD en el archivo .env}
+    restart: unless-stopped

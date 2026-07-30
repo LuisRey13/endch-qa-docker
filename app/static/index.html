@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Asistente ENDCH · Manual de Usuario</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <span class="brand-mark">ENDCH</span>
+      <span class="brand-sub">Secretaría de Ciencia, Humanidades, Tecnología e Innovación</span>
+    </div>
+    <nav class="header-tags">
+      <span class="tag tag-teal">Ciencia y Humanidades</span>
+      <span class="tag tag-pink">Divulgación Global</span>
+      <span class="tag tag-gold">CIBIOGEM</span>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <h1>Asistente de Consulta del Manual ENDCH</h1>
+    <p>Escribe tu duda sobre la plataforma de la Estrategia Nacional de Divulgación de la Ciencia
+       y las Humanidades. El asistente aprende con cada respuesta que confirmas o agregas.</p>
+  </section>
+
+  <section class="ask-card">
+    <form id="form-pregunta" autocomplete="off">
+      <label for="input-pregunta">Tu pregunta</label>
+      <div class="ask-row">
+        <input
+          type="text"
+          id="input-pregunta"
+          name="pregunta"
+          placeholder="Ej. ¿Cómo elimino un registro capturado por error?"
+          required
+        />
+        <button type="submit" class="btn btn-teal" id="btn-preguntar">Preguntar</button>
+      </div>
+
+      <details class="filtros">
+        <summary>Filtrar por perfil o sección (opcional)</summary>
+        <div class="filtros-grid">
+          <div>
+            <label for="select-perfil">Perfil</label>
+            <select id="select-perfil" name="perfil">
+              <option value="">Todos</option>
+              <option value="Capturista">Capturista</option>
+              <option value="Usuario SECIHTI">Usuario SECIHTI</option>
+              <option value="Administrador">Administrador</option>
+            </select>
+          </div>
+          <div>
+            <label for="input-seccion">Sección</label>
+            <input type="text" id="input-seccion" name="seccion" placeholder="Ej. Generalidades" />
+          </div>
+        </div>
+      </details>
+    </form>
+  </section>
+
+  <section id="resultado" class="resultado-card oculto">
+    <div id="aviso-confianza" class="aviso oculto">
+      La coincidencia encontrada tiene similitud baja; la respuesta podría no ser exacta.
+    </div>
+
+    <div class="respuesta-principal">
+      <p class="etiqueta">Pregunta relacionada en el manual</p>
+      <p id="pregunta-relacionada" class="pregunta-relacionada"></p>
+      <p class="meta">
+        <span id="meta-seccion" class="chip"></span>
+        <span id="meta-perfil" class="chip"></span>
+      </p>
+      <p class="etiqueta">Respuesta</p>
+      <p id="respuesta-texto" class="respuesta-texto"></p>
+    </div>
+
+    <div class="feedback-row">
+      <span class="feedback-label">¿Esta respuesta te sirvió?</span>
+      <button id="btn-positivo" class="btn btn-pequeno btn-teal-outline">👍 Sí</button>
+      <button id="btn-negativo" class="btn btn-pequeno btn-pink-outline">👎 No</button>
+    </div>
+
+    <div id="panel-manual" class="panel-manual oculto">
+      <p class="etiqueta">Escribe tú la respuesta correcta</p>
+      <p class="ayuda">Tu pregunta y respuesta se guardarán para mejorar al asistente.</p>
+      <textarea id="textarea-respuesta-manual" rows="4" placeholder="Escribe aquí la respuesta correcta..."></textarea>
+      <div class="filtros-grid">
+        <div>
+          <label for="manual-perfil">Perfil</label>
+          <select id="manual-perfil">
+            <option value="Todos">Todos</option>
+            <option value="Capturista">Capturista</option>
+            <option value="Usuario SECIHTI">Usuario SECIHTI</option>
+            <option value="Administrador">Administrador</option>
+          </select>
+        </div>
+        <div>
+          <label for="manual-seccion">Sección</label>
+          <input type="text" id="manual-seccion" placeholder="Ej. Generalidades" />
+        </div>
+      </div>
+      <button id="btn-guardar-manual" class="btn btn-gold">Guardar mi respuesta</button>
+      <p id="manual-confirmacion" class="confirmacion oculto">¡Gracias! Tu respuesta fue agregada.</p>
+    </div>
+
+    <p id="feedback-confirmacion" class="confirmacion oculto"></p>
+  </section>
+
+  <section id="sin-resultados" class="resultado-card oculto">
+    <p>No se encontraron coincidencias con los filtros aplicados. Intenta sin filtros o
+       agrega tú mismo la respuesta correcta.</p>
+    <textarea id="textarea-sin-resultado" rows="4" placeholder="Escribe aquí la respuesta correcta..."></textarea>
+    <button id="btn-guardar-sin-resultado" class="btn btn-gold">Guardar mi respuesta</button>
+    <p id="sin-resultado-confirmacion" class="confirmacion oculto">¡Gracias! Tu respuesta fue agregada.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-texto">
+      <h2>Programa de Robustecimiento de la Base de Conocimiento</h2>
+      <p>
+        Estrategia Nacional de Divulgación de la Ciencia y las Humanidades (ENDCH) ·
+        Secretaría de Ciencia, Humanidades, Tecnología e Innovación (Secihti)
+      </p>
+    </div>
+    <button id="btn-descarga-discreto" class="btn-descarga-discreto" title="Exportar base de datos">
+      ⬇ Exportar datos
+    </button>
+  </div>
+</footer>
+
+<div id="modal-admin" class="modal oculto">
+  <div class="modal-contenido">
+    <h3>Exportar base de conocimiento</h3>
+    <p class="ayuda">Acceso restringido.</p>
+    <label for="admin-user">Usuario</label>
+    <input type="text" id="admin-user" autocomplete="username" />
+    <label for="admin-pass">Contraseña</label>
+    <input type="password" id="admin-pass" autocomplete="current-password" />
+    <p id="admin-error" class="aviso oculto">Credenciales inválidas.</p>
+    <div class="modal-botones">
+      <button id="btn-modal-cancelar" class="btn btn-pequeno">Cancelar</button>
+      <button id="btn-modal-descargar" class="btn btn-pequeno btn-gold">Descargar JSON</button>
+    </div>
+  </div>
+</div>
+
+<script src="/js/script.js"></script>
+</body>
+</html>

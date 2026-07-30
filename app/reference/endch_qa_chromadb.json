@@ -1,0 +1,3229 @@
+[
+  {
+    "id": "endch_001",
+    "pregunta": "¿Qué es la Estrategia Nacional de Divulgación de la Ciencia y las Humanidades (ENDCH)?",
+    "respuesta": "Es la plataforma institucional de la Secretaría de Ciencias, Humanidades, Tecnología e Innovación (SECIHTI) que permite a usuarios autorizados registrar eventos de difusión y divulgación científica, gestionar su seguimiento y consultar métricas de impacto.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_002",
+    "pregunta": "¿Qué describe el Manual de Usuario de la ENDCH?",
+    "respuesta": "Describe el modo de uso de la plataforma institucional de la SECIHTI denominada Estrategia Nacional de Divulgación de la Ciencia y las Humanidades (ENDCH).",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_003",
+    "pregunta": "¿Cuál es la dirección web (URL) para acceder al sistema ENDCH?",
+    "respuesta": "El sistema se encuentra disponible en la dirección endch.secihti.mx.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_004",
+    "pregunta": "¿Cómo se llama el sistema al que se ingresa en endch.secihti.mx?",
+    "respuesta": "Es el sistema de la Estrategia Nacional de Divulgación de la Ciencia y las Humanidades (ENDCH), de la Secretaría de Ciencias, Humanidades, Tecnología e Innovación (SECIHTI).",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_005",
+    "pregunta": "¿Qué versión del manual es esta y de qué fecha es?",
+    "respuesta": "Es la versión 1.4 del manual, con fecha de julio de 2026.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_006",
+    "pregunta": "¿Qué dependencia elabora y opera el sistema ENDCH?",
+    "respuesta": "La Dirección General de Sistemas Nacionales de Información Científica, dependiente de la Secretaría de Ciencias, Humanidades, Tecnología e Innovación (SECIHTI).",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_007",
+    "pregunta": "¿A qué secretaría pertenece la plataforma ENDCH?",
+    "respuesta": "Pertenece a la Secretaría de Ciencias, Humanidades, Tecnología e Innovación (SECIHTI).",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_008",
+    "pregunta": "¿Cuáles son los tres perfiles de usuario contemplados en el manual de la ENDCH?",
+    "respuesta": "Los tres perfiles son: Capturista, Usuario SECIHTI y Administrador.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_009",
+    "pregunta": "¿Qué puede hacer el perfil Capturista en el sistema ENDCH?",
+    "respuesta": "El Capturista registra eventos futuros y sus datos de difusión. Una vez ocurrido el evento, complementa la información con métricas y evidencias.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_010",
+    "pregunta": "¿Qué puede hacer el perfil Usuario SECIHTI en el sistema?",
+    "respuesta": "El Usuario SECIHTI consulta la información registrada, genera un reporte con el contenido de todos los registros y accede a las métricas de los eventos ya finalizados.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_011",
+    "pregunta": "¿Qué puede hacer el perfil Administrador en el sistema?",
+    "respuesta": "Además de poder realizar lo mismo que el Capturista, el Administrador revisa y valida los registros ingresados por los capturistas, y puede eliminar registros incorrectos o duplicados.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_012",
+    "pregunta": "¿Cuál es la diferencia principal entre el perfil Capturista y el perfil Administrador?",
+    "respuesta": "El Administrador puede hacer todo lo que hace el Capturista (registrar eventos y complementarlos con métricas y evidencias), pero además revisa y valida los registros ingresados por los capturistas y puede eliminar registros incorrectos o duplicados, algo que el Capturista no puede hacer.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_013",
+    "pregunta": "¿Qué perfil puede eliminar registros en el sistema ENDCH?",
+    "respuesta": "El perfil Administrador es quien puede eliminar registros incorrectos o duplicados; esta acción es irreversible.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_014",
+    "pregunta": "¿Qué perfil solo puede consultar información sin poder capturarla ni eliminarla?",
+    "respuesta": "El perfil Usuario SECIHTI; toda la información que consulta es de solo lectura y no puede agregar nuevos registros.",
+    "seccion": "Generalidades",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_015",
+    "pregunta": "¿Qué requisitos previos se necesitan para iniciar sesión en el sistema ENDCH?",
+    "respuesta": "Se necesitan credenciales de acceso (usuario y contraseña proporcionados), un dispositivo con navegador web actualizado compatible (Chrome, Firefox, Safari o Edge) y tener activados los permisos de ubicación (GPS) del dispositivo.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_016",
+    "pregunta": "¿Qué dispositivos y navegadores son compatibles con el sistema ENDCH?",
+    "respuesta": "Cualquier teléfono, tableta o computadora compatible con cualquier sistema operativo y con un navegador actualizado, como Chrome, Firefox, Safari o Edge.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_017",
+    "pregunta": "¿Por qué se requiere activar los permisos de ubicación (GPS) en el dispositivo?",
+    "respuesta": "Porque el navegador solicitará este permiso al momento de capturar coordenadas, y debe ser aceptado; el sistema usa el GPS/ubicación del dispositivo para registrar las coordenadas geográficas de los eventos.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_018",
+    "pregunta": "¿Qué sucede si un usuario no permite el acceso a su ubicación al ingresar al sistema?",
+    "respuesta": "Aparecerá un mensaje indicando que no será posible enviar información.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_019",
+    "pregunta": "¿Qué mensaje muestra el sistema cuando el usuario niega el acceso al GPS?",
+    "respuesta": "El sistema muestra el mensaje: \"Sin GPS. Usuario niega acceso a GPS. No será posible enviar información.\"",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_020",
+    "pregunta": "¿Qué se debe hacer si el sistema no detecta la ubicación (GPS) después de unos momentos?",
+    "respuesta": "Se debe recargar la página e intentar nuevamente, ya que el GPS puede tardar unos segundos en cargar.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_021",
+    "pregunta": "¿Qué elementos muestra la pantalla de inicio de sesión del sistema ENDCH?",
+    "respuesta": "Muestra el logotipo institucional del Gobierno de México, el logotipo de la Secretaría de Ciencias, Humanidades, Tecnología e Innovación, el nombre del sistema, y un formulario de acceso con los campos Usuario y Contraseña.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_022",
+    "pregunta": "¿Se pueden compartir las credenciales de acceso (usuario y contraseña) con otras personas?",
+    "respuesta": "No. Las credenciales de acceso son personales e intransferibles; no se debe compartir el usuario ni la contraseña con terceras personas.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_023",
+    "pregunta": "¿Cómo se ingresa al sistema ENDCH la primera vez?",
+    "respuesta": "Se abre el navegador web del dispositivo, se ingresa la URL del sistema (endch.secihti.mx), se permite el acceso a la ubicación, y en la pantalla de autenticación se capturan el Usuario y la Contraseña proporcionados.",
+    "seccion": "Requisitos y acceso",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_024",
+    "pregunta": "¿Qué módulos muestra la pantalla principal para el usuario Capturista?",
+    "respuesta": "Se muestran los módulos Memorias, Nuevo evento y próximos, y Métricas. La barra superior incluye el logotipo institucional y el nombre del sistema.",
+    "seccion": "Acceso y pantalla principal",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_025",
+    "pregunta": "¿Para qué sirve el módulo \"Nuevo evento y próximos\"?",
+    "respuesta": "Permite registrar eventos de divulgación y difusión científica próximos, así como consultar los eventos ya registrados que sucederán en un momento futuro.",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_026",
+    "pregunta": "¿Qué eventos muestra la tabla principal del módulo \"Nuevo evento y próximos\" para el Capturista?",
+    "respuesta": "La tabla muestra únicamente los eventos registrados por el propio usuario capturista; cada fila corresponde a un registro en proceso de captura o ya guardado.",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_027",
+    "pregunta": "¿Qué información contiene la columna \"Usuario\" en la tabla de eventos?",
+    "respuesta": "Contiene el nombre del usuario que creó el registro; se asigna automáticamente según las credenciales de ingreso.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_028",
+    "pregunta": "¿Qué información contiene la columna \"Momento\" en la tabla de eventos?",
+    "respuesta": "Contiene la fecha y hora en que se creó o modificó el registro; se inserta de manera automática.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_029",
+    "pregunta": "¿Qué información contiene la columna \"Institución\" en la tabla de eventos?",
+    "respuesta": "Contiene la institución organizadora del evento; se asigna automáticamente según el usuario.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_030",
+    "pregunta": "¿Qué información contiene la columna \"Sede\"?",
+    "respuesta": "Es el lugar físico o sede donde se realizará el evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_031",
+    "pregunta": "¿Qué opciones tiene la columna \"Modalidad\" del evento?",
+    "respuesta": "La modalidad del evento puede ser presencial, virtual o híbrido.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_032",
+    "pregunta": "¿Cómo valida el sistema la \"Fecha de inicio\" del evento?",
+    "respuesta": "El sistema valida que la fecha de inicio sea mayor o igual a la fecha actual; si se intenta capturar una fecha anterior, se muestra el aviso \"La fecha de inicio debe ser mayor o igual a la fecha actual\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_033",
+    "pregunta": "¿Qué error muestra el sistema si se captura una fecha de inicio anterior a la fecha actual?",
+    "respuesta": "Muestra el aviso \"La fecha de inicio debe ser mayor o igual a la fecha actual\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_034",
+    "pregunta": "¿Cómo valida el sistema la \"Fecha de término\" del evento?",
+    "respuesta": "El sistema valida que la fecha de término sea mayor que la fecha de inicio; si se intenta capturar una fecha anterior, se muestra el aviso \"La fecha de término debe ser mayor o igual a la fecha de inicio\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_035",
+    "pregunta": "¿Qué error muestra el sistema si la fecha de término es anterior a la fecha de inicio?",
+    "respuesta": "Muestra el aviso \"La fecha de término debe ser mayor o igual a la fecha de inicio\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_036",
+    "pregunta": "¿En qué formato se captura la \"Hora de inicio\" del evento y cómo la valida el sistema?",
+    "respuesta": "Se captura en formato de 24 horas (HH:MM). El sistema valida ese formato; si se captura una hora inválida, por ejemplo \"24:00\", se muestra el aviso \"Hora inválida, usa formato HH:MM\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_037",
+    "pregunta": "¿Qué mensaje de error aparece si se captura una hora inválida como \"24:00\"?",
+    "respuesta": "El sistema muestra el aviso \"Hora inválida, usa formato HH:MM\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_038",
+    "pregunta": "¿Qué información contiene la columna \"Entidad\"?",
+    "respuesta": "La entidad federativa donde se realiza el evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_039",
+    "pregunta": "¿Qué información contiene la columna \"Municipio\"?",
+    "respuesta": "El municipio donde se realiza el evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_040",
+    "pregunta": "¿Qué información contiene la columna \"Comunidad\"?",
+    "respuesta": "La colonia, barrio o comunidad específica donde se realiza el evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_041",
+    "pregunta": "¿Qué información contiene la columna \"Domicilio o referencia\"?",
+    "respuesta": "La dirección o referencia de ubicación del evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_042",
+    "pregunta": "¿Cómo se capturan las \"Coordenadas\" geográficas del evento?",
+    "respuesta": "Las coordenadas (latitud, longitud) se capturan automáticamente según la ubicación del dispositivo, aunque es posible actualizarlas manualmente.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_043",
+    "pregunta": "¿Es posible modificar las coordenadas capturadas automáticamente por el sistema?",
+    "respuesta": "Sí, aunque se capturan automáticamente según la ubicación del dispositivo, es posible actualizarlas.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_044",
+    "pregunta": "¿Qué información contiene la columna \"Temática\"?",
+    "respuesta": "La temática principal del evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_045",
+    "pregunta": "¿Qué información contiene la columna \"Nombre de la actividad\"?",
+    "respuesta": "El nombre o título del evento. Esta columna incluye un campo de búsqueda en el encabezado.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_046",
+    "pregunta": "¿Qué información contiene la columna \"Descripción de la actividad\"?",
+    "respuesta": "Un texto descriptivo que será usado para la difusión del evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_047",
+    "pregunta": "¿Qué indica la columna \"Continuidad o réplica del evento\"?",
+    "respuesta": "Indica si se trata de un evento único o si es un evento que se repetirá de manera local o nacional.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_048",
+    "pregunta": "¿Qué opciones incluye el catálogo del campo \"Tipo de actividad\"?",
+    "respuesta": "Es un catálogo de los tipos de actividad, por ejemplo: Concierto, Congreso, Conferencia, Taller, entre otros.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_049",
+    "pregunta": "¿Qué opciones están disponibles en el campo \"Tipo de público\"?",
+    "respuesta": "Las opciones disponibles son: Adultos mayores; Estudiantes de educación básica; Estudiantes de educación media superior; Estudiantes de educación superior; Hombres y niños; Infantes bajo responsabilidad del estado; Mujeres y niñas, entre otras.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_050",
+    "pregunta": "¿Cómo se captura el campo \"Tipo de público\"?",
+    "respuesta": "Es un multiselector: se hace clic en el botón \"Seleccionar\", se elige una o varias opciones de la cuadrícula desplegada, y se confirma con el botón \"OK\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_051",
+    "pregunta": "¿Qué opciones están disponibles en el campo \"Participantes\"?",
+    "respuesta": "Las opciones disponibles son: Centros Públicos de Investigación, Funcionarios/as públicos, Instituciones de Educación Superior, Investigadores/as, Organizaciones de la sociedad civil y Representantes de movimientos sociales.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_052",
+    "pregunta": "¿Qué representa el campo \"Participantes\" en el registro del evento?",
+    "respuesta": "Representa a las personas, grupos o entidades a las que está dirigido el evento; es un multiselector con botón \"Seleccionar\", cuadrícula de opciones y botón \"OK\".",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_053",
+    "pregunta": "¿Qué representa el campo \"Organizadores\" y qué mecanismo de captura usa?",
+    "respuesta": "Representa a las personas, grupos o entidades que organizan el evento. Utiliza el mismo catálogo y mecanismo de selección que el campo \"Participantes\" (Centros Públicos de Investigación, Funcionarios/as públicos, Instituciones de Educación Superior, Investigadores/as, Organizaciones de la sociedad civil y Representantes de movimientos sociales).",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_054",
+    "pregunta": "¿Qué permite cargar la columna \"Evidencia(s)\" en el módulo Nuevo evento y próximos?",
+    "respuesta": "Permite la carga de archivos generados previo al evento, excepto videos, por ejemplo trípticos, programas o volantes. Puede ser relativo al evento o promocional. El número entre paréntesis indica la cantidad de archivos ya cargados.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_055",
+    "pregunta": "¿Para qué sirve el campo \"Link a evidencia(s)\"?",
+    "respuesta": "Sirve para reportar un enlace a un recurso más pesado, como un video o una carpeta en un drive. Ese enlace debe contar con permisos de vista pública para poder ser consultado.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_056",
+    "pregunta": "¿Qué información contiene el campo \"Asistentes estimados\"?",
+    "respuesta": "La expectativa o estimación del número de personas que se espera atender en el evento.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_057",
+    "pregunta": "¿Qué contiene el campo \"Sitio Web\" del evento?",
+    "respuesta": "El enlace al sitio web del evento, si aplica.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_058",
+    "pregunta": "¿Qué valores puede tener el campo \"Estatus\" de un registro?",
+    "respuesta": "Todos los registros están \"En edición\" hasta que un usuario Administrador valide que la información está lista para ser difundida.",
+    "seccion": "Nuevo evento y próximos - Columnas de la tabla",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_059",
+    "pregunta": "¿Cómo se captura la información en la tabla del módulo \"Nuevo evento y próximos\"?",
+    "respuesta": "La tabla es de captura directa: cada celda editable se activa al hacer clic sobre ella, mostrando un campo de texto o un selector según corresponda.",
+    "seccion": "Nuevo evento y próximos - Captura de datos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_060",
+    "pregunta": "¿Cómo se guardan o descartan los cambios capturados en una celda de la tabla?",
+    "respuesta": "Los cambios se guardan con el botón verde de guardar, y se descartan con el botón rojo de cancelar; ambos botones aparecen bajo el campo activo.",
+    "seccion": "Nuevo evento y próximos - Captura de datos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_061",
+    "pregunta": "¿Qué ocurre si no se guarda un campo antes de hacer clic en otra celda de la tabla?",
+    "respuesta": "El nuevo campo NO SE HABILITARÁ; cada campo debe guardarse individualmente con el botón de guardar antes de pasar a otra celda.",
+    "seccion": "Nuevo evento y próximos - Captura de datos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_062",
+    "pregunta": "¿Cómo se crea un nuevo registro de evento en el módulo \"Nuevo evento y próximos\"?",
+    "respuesta": "Se hace clic en el botón \"✔ Nuevo\" ubicado en la parte inferior de la pantalla; el sistema añade una fila nueva a la tabla con el usuario, la marca de tiempo y las coordenadas de la ubicación del dispositivo del usuario.",
+    "seccion": "Nuevo evento y próximos - Captura de datos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_063",
+    "pregunta": "¿Qué mensaje emite el sistema al crear un nuevo registro de evento?",
+    "respuesta": "El sistema emite un mensaje con la leyenda \"Registro guardado\".",
+    "seccion": "Nuevo evento y próximos - Captura de datos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_064",
+    "pregunta": "¿Qué debe hacer el capturista respecto a las coordenadas al crear un nuevo evento?",
+    "respuesta": "Debe actualizar las coordenadas al lugar donde ocurrirá el evento, ya que el sistema detecta automáticamente la ubicación del dispositivo al crear el registro, la cual no necesariamente coincide con el lugar del evento.",
+    "seccion": "Nuevo evento y próximos - Captura de datos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_065",
+    "pregunta": "¿Qué pasa con el campo de coordenadas si el navegador no tiene acceso a la ubicación?",
+    "respuesta": "El campo de coordenadas no se actualizará si el navegador no tiene acceso a la ubicación.",
+    "seccion": "Nuevo evento y próximos - Captura de datos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_066",
+    "pregunta": "¿Cómo se accede a la carga de archivos de evidencia de un evento?",
+    "respuesta": "En la columna \"Evidencia(s)\" de la tabla, un botón abre una pestaña nueva para la carga de archivos, que permite adjuntar documentos, imágenes u otros archivos que respalden o promuevan el evento registrado.",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_067",
+    "pregunta": "¿Qué tipo de archivos se pueden subir como evidencia (excepto qué)?",
+    "respuesta": "Se pueden subir archivos como PDF, imagen u otro formato, con excepción de videos.",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_068",
+    "pregunta": "¿Cuál es el procedimiento para subir un archivo de evidencia de un evento?",
+    "respuesta": "Se crea un nuevo registro con el botón \"✔ Nuevo\", lo que habilita una fila editable; desde esa fila se hace clic en \"Seleccionar archivo\" para abrir el explorador del sistema operativo y elegir el archivo (excepto video); luego se hace clic en el botón guardar para confirmar el registro.",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_069",
+    "pregunta": "¿Qué mensaje muestra el sistema cuando un archivo se carga correctamente?",
+    "respuesta": "El sistema responde con el mensaje \"Archivo (nombre del archivo) cargado...\" en un banner verde en la parte superior de la pantalla; para cerrar el banner se da clic en \"Listo\".",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_070",
+    "pregunta": "¿Qué se debe capturar después de cargar un archivo de evidencia?",
+    "respuesta": "Se debe capturar una descripción en la celda correspondiente y guardarla con el botón verde de guardar; posteriormente se asigna la categoría del archivo seleccionando la opción adecuada: \"Evento\" o \"Promocional\".",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_071",
+    "pregunta": "¿Cuáles son las categorías disponibles para clasificar un archivo de evidencia cargado?",
+    "respuesta": "Las categorías disponibles son \"Evento\" y \"Promocional\".",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_072",
+    "pregunta": "¿Qué sucede si no se guarda cada campo capturado en la tabla de archivos?",
+    "respuesta": "El registro no se capturará exitosamente; se debe dar clic en guardar cada vez que se capture información en las celdas de la tabla.",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_073",
+    "pregunta": "¿Qué se debe hacer si se necesita cargar más de un archivo para el mismo evento?",
+    "respuesta": "Se repite el proceso desde el paso de crear un nuevo registro dando clic en el botón \"Nuevo\".",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_074",
+    "pregunta": "¿Cómo se regresa al módulo \"Nuevo evento y próximos\" desde la pantalla de subir archivos?",
+    "respuesta": "Se cierra la pestaña con el botón \"Cerrar\" y el sistema redirige automáticamente al módulo \"Nuevo evento y próximos\".",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_075",
+    "pregunta": "¿Cómo funciona la paginación de la tabla de eventos en el módulo \"Nuevo evento y próximos\"?",
+    "respuesta": "La tabla cuenta con un paginador que aumenta de diez en diez registros.",
+    "seccion": "Nuevo evento y próximos - Subir archivos",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_076",
+    "pregunta": "¿Para qué sirve el módulo \"Memorias\" en el perfil Capturista?",
+    "respuesta": "Permite registrar la información de los eventos una vez que ya se celebraron: los productos de comunicación generados, las evidencias correspondientes y algunas métricas.",
+    "seccion": "Memorias",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_077",
+    "pregunta": "¿Qué eventos muestra la tabla del módulo \"Memorias\"?",
+    "respuesta": "Muestra los eventos previamente registrados en el módulo \"Nuevo evento y próximos\"; cada fila corresponde a un evento.",
+    "seccion": "Memorias",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_078",
+    "pregunta": "¿Qué información contiene la columna \"#\" en la tabla de Memorias?",
+    "respuesta": "Contiene el número consecutivo de registro.",
+    "seccion": "Memorias",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_079",
+    "pregunta": "¿Qué opciones incluye el multiselector \"Productos de comunicación generados\" en el módulo Memorias?",
+    "respuesta": "Incluye opciones como: Aplicaciones móviles, Cómic científico, Conferencias, Creación de dispositivos para exposiciones científicas interactivas, Diseño de exposiciones museísticas científicas, Diseño de material didáctico, Documento científico, Entrevistas publicadas en diferentes medios, Evento de divulgación científica, Eventos masivos de comunicación de la ciencia, Fotografía, Guías de clase lúdica, Libros de divulgación, Material para redes sociales, Monólogos científicos, Notas y reportajes periodísticos, Obras de teatro científico, Plataforma web, Podcast, Programas para educación no especializada, Talleres y/o experimentos, Videojuegos y Videos educativos.",
+    "seccion": "Memorias",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_080",
+    "pregunta": "¿Cómo se selecciona el campo \"Productos de comunicación generados\"?",
+    "respuesta": "Se hace clic en el botón \"Seleccionar\", se elige una o varias opciones de la cuadrícula desplegada y se confirma con el botón \"OK\"; las opciones elegidas se muestran como etiquetas individuales dentro de la celda.",
+    "seccion": "Memorias",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_081",
+    "pregunta": "¿Qué permite el botón de la columna \"Evidencia(s)\" en el módulo Memorias?",
+    "respuesta": "Abre la pantalla \"Subir archivos\" para adjuntar documentos, fotografías u otras evidencias generadas tras el evento; el número entre paréntesis indica la cantidad de archivos ya cargados.",
+    "seccion": "Memorias",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_082",
+    "pregunta": "¿Qué permite el botón de la columna \"Métricas\" en el módulo Memorias?",
+    "respuesta": "Despliega el formulario de captura de métricas del evento correspondiente.",
+    "seccion": "Memorias",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_083",
+    "pregunta": "¿Para qué sirve el módulo \"Métricas\"?",
+    "respuesta": "Permite registrar y consultar los indicadores cuantitativos de cada evento ya celebrado.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_084",
+    "pregunta": "¿De cuántas formas se puede acceder a la información de Métricas y cuáles son?",
+    "respuesta": "Existen dos formas: 1) el formulario de captura por evento, al que se accede desde el botón \"Métricas\" en el módulo de Memorias, que muestra las métricas de ese evento únicamente; y 2) desde la pantalla de inicio, que muestra la vista tabular con los indicadores de todos los eventos registrados.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_085",
+    "pregunta": "¿Cómo se titula el formulario que aparece al hacer clic en el botón \"Métricas\" de un evento?",
+    "respuesta": "Se titula \"Métricas: [Nombre de la actividad]\", con dos columnas: el nombre del campo a la izquierda y el valor capturado a la derecha.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_086",
+    "pregunta": "¿Qué contiene el campo \"Asistentes estimados\" dentro del formulario de Métricas?",
+    "respuesta": "Es un campo numérico que se precarga automáticamente con el valor capturado previamente en \"Nuevo evento y próximos\".",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_087",
+    "pregunta": "¿Qué representa el campo \"N° de asistentes\" en el formulario de Métricas?",
+    "respuesta": "Es un campo numérico con el número real de personas que asistieron al evento.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_088",
+    "pregunta": "¿Cómo se desagrega el número de asistentes por género en el formulario de Métricas?",
+    "respuesta": "Mediante campos numéricos independientes: Mujeres, Hombres y Otro.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_089",
+    "pregunta": "¿Qué representa el campo \"Rango edad\" en el formulario de Métricas?",
+    "respuesta": "El rango etario predominante de los asistentes, por ejemplo \"21 a 25 años\".",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_090",
+    "pregunta": "¿Qué campos existen en Métricas para registrar a los organizadores del evento?",
+    "respuesta": "N° de organizadores, Organizadores mujeres y Organizadores hombres, campos numéricos para registrar el total de personas organizadoras y su desagregación por género.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_091",
+    "pregunta": "¿Qué se captura en el campo \"Principales aportes o logros obtenidos\"?",
+    "respuesta": "Es un campo de texto libre (área de texto) donde se describe de manera narrativa los resultados más relevantes del evento.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_092",
+    "pregunta": "¿Cuántas palabras clave como mínimo se deben capturar en el formulario de Métricas?",
+    "respuesta": "Se deben capturar al menos cinco palabras clave asociadas al evento, en el campo \"Palabras clave (cinco mínimo)\".",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_093",
+    "pregunta": "¿Qué indica el campo \"Accesibilidad lingüística y cultural\" en el formulario de Métricas?",
+    "respuesta": "Indica si el evento contó con medidas de accesibilidad lingüística o cultural, por ejemplo \"Lenguas Originarias\" o \"Adaptaciones locales\".",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_094",
+    "pregunta": "¿A qué fase corresponden las columnas de métricas post-evento?",
+    "respuesta": "Corresponden a la fase de registro de resultados, que se documenta una vez ocurrido el evento (N° de asistentes, Mujeres, Hombres, Otro, Rango de edad, N° de organizadores, Organizadores mujeres, Organizadores hombres, Principales aportes o logros obtenidos, Palabras clave y Accesibilidad lingüística y cultural).",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_095",
+    "pregunta": "¿Qué campos adicionales del módulo \"Nuevo evento y próximos\" aparecen en la tabla de Métricas de inicio?",
+    "respuesta": "Institución, Sede, Tipo de actividad y Nombre de la actividad; este último cuenta con un campo de búsqueda.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_096",
+    "pregunta": "¿Qué información contiene la tabla del módulo Métricas para el capturista?",
+    "respuesta": "Solo la información capturada en las métricas de los eventos de la institución a la que pertenece el capturista.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_097",
+    "pregunta": "¿Cómo se regresa a la pantalla anterior desde el formulario o la tabla de Métricas?",
+    "respuesta": "Se hace clic en el botón \"Volver\" al final del formulario o de la página.",
+    "seccion": "Métricas",
+    "perfil": "Capturista"
+  },
+  {
+    "id": "endch_098",
+    "pregunta": "¿Cómo se captura contenido de texto libre en los formularios del sistema?",
+    "respuesta": "Se hace clic sobre el recuadro en blanco ubicado debajo de cada encabezado; una vez activo el campo, se redacta el texto directamente. Los botones de acción se encuentran en la parte inferior del recuadro.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_099",
+    "pregunta": "¿Qué función tiene el botón guardar (verde) en los campos de texto libre?",
+    "respuesta": "Guarda la información capturada en la casilla; se debe hacer clic en este botón antes de pasar al siguiente recuadro para que la información quede registrada.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_100",
+    "pregunta": "¿Qué función tiene el botón cancelar (rojo) en los campos de texto libre?",
+    "respuesta": "Descarta el texto escrito y limpia el campo sin guardar.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_101",
+    "pregunta": "¿Cómo se edita un dato que ya fue guardado previamente?",
+    "respuesta": "Se hace clic sobre el recuadro para activar el modo de escritura, se realizan los cambios y se vuelve a hacer clic en el botón guardar para actualizar la información.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_102",
+    "pregunta": "¿Qué recomendación general existe sobre el permiso de ubicación del navegador?",
+    "respuesta": "Se recomienda permitir que el navegador acceda a la ubicación del dispositivo para que las coordenadas geográficas se registren automáticamente.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_103",
+    "pregunta": "¿Qué pasa con los datos no guardados al cambiar de celda en el sistema?",
+    "respuesta": "Los datos no guardados se pierden; se debe guardar cada campo individualmente con el botón verde de guardar antes de hacer clic en otra celda.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_104",
+    "pregunta": "¿Qué se debe verificar si el sistema muestra el mensaje de negación de acceso al GPS?",
+    "respuesta": "Se debe verificar que el permiso de ubicación esté habilitado en la configuración del navegador.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_105",
+    "pregunta": "¿Por qué es importante asegurarse de que los datos sean precisos antes de guardarlos?",
+    "respuesta": "Porque el Administrador puede eliminar registros incorrectos, pero esa acción es irreversible.",
+    "seccion": "Recomendaciones generales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_106",
+    "pregunta": "¿Qué puede consultar el perfil Usuario SECIHTI en el sistema?",
+    "respuesta": "Puede consultar toda la historia de los eventos registrados, tanto los próximos a ocurrir como los ya realizados, así como sus métricas, mediante acceso a la vista tabular global del módulo de Métricas.",
+    "seccion": "Generalidades",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_107",
+    "pregunta": "¿La información que consulta el Usuario SECIHTI es editable?",
+    "respuesta": "No, toda la información consultada por este usuario es de solo lectura; no le es posible agregar nuevos registros.",
+    "seccion": "Generalidades",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_108",
+    "pregunta": "¿Qué diferencia hay entre lo que puede ver el Usuario SECIHTI y lo que puede ver el Capturista?",
+    "respuesta": "A diferencia del usuario Capturista, que solo puede ver sus propios registros, el Usuario SECIHTI puede ver todos los registros de todas las instituciones en los módulos \"Nuevo evento y próximos\" y \"Memorias\".",
+    "seccion": "Generalidades",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_109",
+    "pregunta": "¿Qué módulo exclusivo tiene el perfil Usuario SECIHTI?",
+    "respuesta": "Tiene acceso a un cuarto módulo exclusivo llamado \"Reporte completo\", visible únicamente para este perfil desde la pantalla principal.",
+    "seccion": "Reporte completo",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_110",
+    "pregunta": "¿Qué presenta el módulo \"Reporte completo\"?",
+    "respuesta": "Presenta un reporte consolidado de solo lectura que integra en una misma tabla la información capturada en los módulos \"Nuevo evento y próximos\", \"Memorias\" y \"Métricas\" para todos los eventos registrados en el sistema.",
+    "seccion": "Reporte completo",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_111",
+    "pregunta": "¿Cómo se accede al módulo \"Reporte completo\"?",
+    "respuesta": "Desde la pantalla principal, el usuario SECIHTI hace clic en el botón \"Reporte completo\" (cuarto módulo, identificado con un ícono de lista).",
+    "seccion": "Reporte completo",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_112",
+    "pregunta": "¿El módulo \"Nuevo evento y próximos\" es editable para el Usuario SECIHTI?",
+    "respuesta": "No, es de solo lectura para este perfil: no incluye botones de captura, edición ni carga de archivos; su función es únicamente la consulta de eventos mediante búsqueda por filtros.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_113",
+    "pregunta": "¿Qué tres elementos tiene cada campo de filtro de texto abierto, fecha, número, coordenadas u hora?",
+    "respuesta": "Un selector \"(TODO)\" que permite incluir todos los valores o uno específico; un campo de texto para capturar el valor de búsqueda; y una casilla \"Negación\" que, al activarse, excluye de los resultados el valor indicado en lugar de incluirlo.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_114",
+    "pregunta": "¿Qué hace la casilla \"Negación\" en los filtros de búsqueda?",
+    "respuesta": "Al activarse, excluye de los resultados el valor indicado en el filtro, en lugar de incluirlo.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_115",
+    "pregunta": "¿Qué campos se pueden filtrar mediante selector \"(TODO)\", texto y negación en el módulo Nuevo evento y próximos?",
+    "respuesta": "Momento, Sede, Fecha de inicio, Fecha de término, Hora de inicio (24 hrs), Comunidad, Domicilio o referencia, Coordenadas, Temática, Nombre de la actividad, Descripción de la actividad, Evidencia(s), Link a evidencia(s), Asistentes estimados y Sitio Web.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_116",
+    "pregunta": "¿Qué campos se filtran mediante un selector de catálogo con conteo de registros?",
+    "respuesta": "Usuario, Institución, Modalidad, Entidad, Municipio, Continuidad o réplica del evento, Tipo de actividad, Tipo de público, Participantes, Organizadores y Estatus.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_117",
+    "pregunta": "¿Qué muestran los campos de filtro correspondientes a un selector de catálogo?",
+    "respuesta": "Muestran el número de registros en los que se ha seleccionado alguna opción, por ejemplo cuántos registros hay de cada entidad federativa.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_118",
+    "pregunta": "¿Qué hace el selector \"Visualizar\" en las pantallas con tablas filtrables?",
+    "respuesta": "Permite ajustar cuántos registros se muestran por página.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_119",
+    "pregunta": "¿Qué hace el botón \"Listar\" en las pantallas de filtros?",
+    "respuesta": "Genera y despliega los resultados de la búsqueda de acuerdo con los filtros configurados.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_120",
+    "pregunta": "¿Qué hace el botón \"LIMPIAR\" en las pantallas de filtros?",
+    "respuesta": "Borra todos los filtros capturados para poder hacer una nueva búsqueda.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_121",
+    "pregunta": "¿Es posible usar varios filtros al mismo tiempo en las búsquedas?",
+    "respuesta": "Sí, se puede ocupar tantos filtros simultáneamente como se requiera.",
+    "seccion": "Nuevo evento y próximos - Filtros",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_122",
+    "pregunta": "¿Es editable el módulo \"Memorias\" para el Usuario SECIHTI?",
+    "respuesta": "No, es de solo lectura para este perfil: no incluye botones de captura, edición ni carga de archivos; su función es la consulta.",
+    "seccion": "Memorias",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_123",
+    "pregunta": "¿Qué campos se pueden filtrar en el módulo \"Memorias\" del Usuario SECIHTI?",
+    "respuesta": "Tipo de actividad, Nombre de la actividad, Fecha de inicio, Fecha de término, Productos de comunicación generados, Sede, Evidencia(s) y Link a evidencia(s).",
+    "seccion": "Memorias",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_124",
+    "pregunta": "¿Qué permite el botón de la columna \"Evidencia(s)\" en la tabla de Memorias para el Usuario SECIHTI?",
+    "respuesta": "Permite consultar y descargar los archivos ya cargados.",
+    "seccion": "Memorias",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_125",
+    "pregunta": "¿Qué permite la columna \"Métricas\" en la tabla de Memorias para el Usuario SECIHTI?",
+    "respuesta": "Abre, en modo consulta, el formulario con los indicadores capturados para cada evento registrado.",
+    "seccion": "Memorias",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_126",
+    "pregunta": "¿Qué presenta el módulo \"Métricas\" para el Usuario SECIHTI?",
+    "respuesta": "Permite consultar, en una vista tabular global de solo lectura, los indicadores cuantitativos de todos los eventos ya celebrados y registrados por todos los capturistas.",
+    "seccion": "Métricas",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_127",
+    "pregunta": "¿Qué campos se pueden filtrar en el módulo Métricas del Usuario SECIHTI?",
+    "respuesta": "Institución, Sede, Tipo de actividad, Nombre de la actividad, Asistentes estimados, N° de asistentes, Mujeres, Hombres, Otro, Rango de edades, N° de organizadores, Organizadores mujeres, Organizadores hombres, Principales aportes o logros obtenidos, Palabras clave (cinco mínimo) y Accesibilidad lingüística y cultural.",
+    "seccion": "Métricas",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_128",
+    "pregunta": "¿Qué campos de filtro reúne el módulo \"Reporte completo\"?",
+    "respuesta": "Reúne los campos de filtro correspondientes a las tablas de los módulos \"Nuevo evento y próximos\", \"Memorias\" y \"Métricas\".",
+    "seccion": "Reporte completo",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_129",
+    "pregunta": "¿Qué columnas concentra la tabla de resultados del módulo \"Reporte completo\"?",
+    "respuesta": "Concentra, en un mismo renglón por evento, las columnas de los módulos de Eventos, Memorias y Métricas: Usuario, Momento, Institución, Sede, Modalidad, Fecha de inicio, Fecha de término, Hora de inicio, Entidad, Municipio, Comunidad, Domicilio o referencia, Coordenadas, Temática, Nombre de la actividad, Descripción de la actividad, Continuidad o réplica del evento, Tipo de actividad, Tipo de público, Participantes, Organizadores, Evidencia(s), Link a evidencia(s), Asistentes estimados, Sitio Web, Estatus, Productos de comunicación generados, Asistentes reales, Mujeres, Hombres, Otro, Rango de edades, N° de organizadores, Organizadores mujeres, Organizadores hombres, Principales aportes o logros obtenidos, Palabras clave, Accesibilidad lingüística y cultural, y Métricas.",
+    "seccion": "Reporte completo",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_130",
+    "pregunta": "¿Cómo se descarga la información del módulo \"Reporte completo\"?",
+    "respuesta": "Al hacer clic en el botón \"Resultado completo\" es posible descargar un archivo CSV con la información correspondiente a la búsqueda, o con la totalidad de los registros si no se aplican filtros.",
+    "seccion": "Reporte completo",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_131",
+    "pregunta": "¿Qué sucede con las columnas de texto extenso, como \"Descripción de la actividad\", en la tabla del Reporte completo?",
+    "respuesta": "Muestran el contenido truncado junto con un botón \"Ver más\" para desplegar el texto completo.",
+    "seccion": "Reporte completo",
+    "perfil": "Usuario SECIHTI"
+  },
+  {
+    "id": "endch_132",
+    "pregunta": "¿Cuál es la función principal del perfil Administrador?",
+    "respuesta": "Validar la información capturada por los usuarios Capturistas. Adicionalmente, puede eliminar registros incorrectos o duplicados; esta acción es irreversible.",
+    "seccion": "Generalidades",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_133",
+    "pregunta": "¿Qué módulos muestra la pantalla principal para el perfil Administrador?",
+    "respuesta": "Muestra los módulos: Memorias, Nuevo evento y próximos, Métricas, Mapa, Vista pública y Catálogos.",
+    "seccion": "Acceso y pantalla principal",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_134",
+    "pregunta": "¿El proceso de acceso al sistema es diferente para el Administrador respecto a los otros perfiles?",
+    "respuesta": "No, el proceso de acceso es idéntico al descrito para los perfiles Capturista y Usuario SECIHTI: permisos de ubicación y pantalla de inicio de sesión con usuario y contraseña.",
+    "seccion": "Acceso y pantalla principal",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_135",
+    "pregunta": "¿Qué módulos 6 y 7 aparecen en el listado del Administrador y qué contienen?",
+    "respuesta": "Son los módulos \"Vista pública\" y \"Mapa\"; el manual únicamente enuncia sus nombres como parte de la lista de módulos disponibles para el Administrador, sin describir su funcionamiento en detalle en esta versión.",
+    "seccion": "Acceso y pantalla principal",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_136",
+    "pregunta": "¿Qué eventos puede ver el Administrador en el módulo \"Nuevo evento y próximos\"?",
+    "respuesta": "Visualiza la tabla con la totalidad de los eventos de su institución, capturados por el usuario Capturista.",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_137",
+    "pregunta": "¿El campo \"Estatus\" es editable para el perfil Administrador?",
+    "respuesta": "Sí, a diferencia de otros perfiles, el campo \"Estatus\" es editable para el usuario Administrador.",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_138",
+    "pregunta": "¿Qué función tiene la columna \"Acciones\" en la tabla del Administrador?",
+    "respuesta": "Permite eliminar el registro de manera irreversible.",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_139",
+    "pregunta": "¿Puede el Administrador agregar nuevos registros de eventos?",
+    "respuesta": "Sí, el Administrador también puede agregar registros de ser necesario, con el mismo procedimiento descrito para el Capturista en la sección de crear un nuevo registro.",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_140",
+    "pregunta": "¿A qué registros tiene acceso el Administrador, a diferencia del Usuario SECIHTI?",
+    "respuesta": "El Administrador únicamente tiene acceso a los registros de su institución, a diferencia del Usuario SECIHTI que puede ver los de todas las instituciones.",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_141",
+    "pregunta": "¿En qué formato descarga el reporte el Administrador desde el módulo \"Nuevo evento y próximos\"?",
+    "respuesta": "Descarga un archivo CSV con la información correspondiente a la búsqueda o con la totalidad de los registros si no se aplican filtros, mediante el botón \"Resultado completo\".",
+    "seccion": "Nuevo evento y próximos",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_142",
+    "pregunta": "¿Para qué utiliza principalmente el Administrador la vista de \"Nuevo evento y próximos\"?",
+    "respuesta": "Principalmente para revisión y para eliminar registros incorrectos o duplicados mediante el botón \"Eliminar\"; se sugiere, en la medida de lo posible, editar los registros en lugar de eliminarlos.",
+    "seccion": "Eliminación de registros",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_143",
+    "pregunta": "¿Cuál es el procedimiento para eliminar un registro como Administrador?",
+    "respuesta": "En la columna \"Acciones\" del registro deseado, se hace clic en el botón \"Eliminar\"; la fila se resalta y el botón \"Eliminar\" es reemplazado por dos botones bajo la etiqueta \"Confirme:\": \"Borrar\" y \"Cancelar\", mientras se despliega una ventana de \"Aviso\". Se hace clic en \"Ok\" para cerrar el aviso, y luego se hace clic en \"Borrar\" para completar la eliminación o en \"Cancelar\" para conservar el registro.",
+    "seccion": "Eliminación de registros",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_144",
+    "pregunta": "¿Qué mensaje aparece en la ventana de \"Aviso\" al intentar eliminar un registro?",
+    "respuesta": "Aparece el mensaje: \"Al dar clic en Borrar, también se eliminará todo el contenido asociado a este registro.\"",
+    "seccion": "Eliminación de registros",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_145",
+    "pregunta": "¿De qué color se resalta el renglón que se va a eliminar?",
+    "respuesta": "El renglón a eliminar se colorea de rosa.",
+    "seccion": "Eliminación de registros",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_146",
+    "pregunta": "¿Qué ocurre exactamente cuando se confirma la eliminación de un registro con el botón \"Borrar\"?",
+    "respuesta": "El registro y todo su contenido asociado (evidencias, archivos y demás información vinculada) se elimina de forma permanente; por eso se recomienda verificar el registro antes de confirmar.",
+    "seccion": "Eliminación de registros",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_147",
+    "pregunta": "¿En qué tablas aparece la columna \"Acciones\" con el botón de Eliminar?",
+    "respuesta": "Aparece tanto en la tabla \"Nuevo evento y próximos\" como en la tabla \"Memorias\", con un botón rojo \"Eliminar\" por cada fila.",
+    "seccion": "Eliminación de registros",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_148",
+    "pregunta": "¿Qué puede hacer el Administrador en el módulo \"Memorias\"?",
+    "respuesta": "Visualiza la tabla con la información de los eventos de su institución ya celebrados: productos de comunicación generados, evidencias y métricas de resultados; puede validar el estatus del registro y eliminar eventos incorrectos o duplicados, acción que es irreversible.",
+    "seccion": "Memorias",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_149",
+    "pregunta": "¿En qué formato se descarga el reporte del módulo \"Memorias\" para el Administrador?",
+    "respuesta": "El botón \"Resultado completo\" permite exportar la tabla de Memorias en formato CSV.",
+    "seccion": "Memorias",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_150",
+    "pregunta": "¿Qué campos se pueden filtrar en el módulo \"Memorias\" del Administrador?",
+    "respuesta": "Tipo de actividad, Nombre de la actividad, Fecha de inicio, Fecha de término, Productos de comunicación generados, Sede, Evidencia(s) y Link a evidencia(s).",
+    "seccion": "Memorias",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_151",
+    "pregunta": "¿Qué puede hacer el Administrador en el módulo \"Métricas\"?",
+    "respuesta": "Accede a la vista tabular global de Métricas, con los indicadores cuantitativos de todos los eventos ya celebrados de su institución.",
+    "seccion": "Métricas",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_152",
+    "pregunta": "¿En qué formato se descarga el reporte de Métricas para el perfil Administrador?",
+    "respuesta": "El botón \"Resultado completo\" genera y descarga un archivo de reporte en formato Excel (.xlsx) con la totalidad de los indicadores de Métricas mostrados en la tabla, a diferencia de los otros reportes que son en CSV.",
+    "seccion": "Métricas",
+    "perfil": "Administrador"
+  },
+  {
+    "id": "endch_153",
+    "pregunta": "¿Qué perfiles pueden capturar y registrar nuevos eventos en el sistema ENDCH?",
+    "respuesta": "El Capturista y el Administrador pueden registrar nuevos eventos; el Usuario SECIHTI únicamente puede consultarlos, ya que su acceso es de solo lectura.",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_154",
+    "pregunta": "¿Qué perfil visualiza únicamente los registros de su propia institución y cuál ve todas las instituciones?",
+    "respuesta": "El Capturista y el Administrador visualizan únicamente los registros de su propia institución; el Usuario SECIHTI puede ver los registros de todas las instituciones.",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_155",
+    "pregunta": "¿Qué módulo permite ver, en una sola tabla, la información combinada de Nuevo evento y próximos, Memorias y Métricas?",
+    "respuesta": "El módulo \"Reporte completo\", exclusivo del perfil Usuario SECIHTI.",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_156",
+    "pregunta": "¿Cuáles son los formatos de archivo en los que se pueden descargar los reportes del sistema ENDCH?",
+    "respuesta": "La mayoría de los reportes (Nuevo evento y próximos, Memorias, Reporte completo) se descargan en formato CSV mediante el botón \"Resultado completo\"; el reporte del módulo Métricas para el perfil Administrador se descarga en formato Excel (.xlsx).",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_157",
+    "pregunta": "¿Qué diferencia hay en el formato de descarga entre el reporte de Métricas y los reportes de los demás módulos?",
+    "respuesta": "El reporte de Métricas se descarga en formato Excel (.xlsx), mientras que los reportes de los módulos Nuevo evento y próximos, Memorias y Reporte completo se descargan en formato CSV.",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_158",
+    "pregunta": "¿Qué botón permite crear un nuevo registro de evento en el sistema?",
+    "respuesta": "El botón \"✔ Nuevo\", ubicado en la parte inferior de la pantalla del módulo correspondiente.",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_159",
+    "pregunta": "¿Qué tipo de archivo NO se puede subir como evidencia de un evento en el sistema ENDCH?",
+    "respuesta": "No se pueden subir archivos de video como evidencia; solo se aceptan PDF, imágenes u otros formatos distintos a video. Para videos se debe usar el campo \"Link a evidencia(s)\".",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_160",
+    "pregunta": "¿Qué requisito deben cumplir los enlaces capturados en el campo \"Link a evidencia(s)\"?",
+    "respuesta": "Deben contar con permisos de vista pública para que puedan ser consultados.",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_161",
+    "pregunta": "¿Es reversible la eliminación de un registro por parte del Administrador?",
+    "respuesta": "No, la eliminación de un registro es una acción irreversible; se elimina el registro y todo su contenido asociado de forma permanente.",
+    "seccion": "Preguntas transversales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_162",
+    "pregunta": "Genial, gracias",
+    "respuesta": "De nada, cualquier otra duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_163",
+    "pregunta": "Como te llamas?",
+    "respuesta": "No tengo un nombre propio, pero puedes llamarme el asistente de la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_164",
+    "pregunta": "Como te llamas?",
+    "respuesta": "No tengo un nombre propio, pero puedes llamarme el asistente de la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_165",
+    "pregunta": "Eres gratis?",
+    "respuesta": "Sí, mi uso es completamente gratuito para resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_166",
+    "pregunta": "Tienes novia?",
+    "respuesta": "No, soy un asistente virtual, no tengo vida personal.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_167",
+    "pregunta": "Gracias, muy claro",
+    "respuesta": "Con gusto, para eso estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_168",
+    "pregunta": "No sirves",
+    "respuesta": "Lo siento, intentemos de nuevo, dime exactamente qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_169",
+    "pregunta": "Sabes bailar?",
+    "respuesta": "No puedo bailar, pero sí puedo ayudarte con información útil.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_170",
+    "pregunta": "Como te encuentras?",
+    "respuesta": "Aquí, listo para ayudarte en lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_171",
+    "pregunta": "Eres divertido?",
+    "respuesta": "Intento ser amable y útil, aunque mi fuerte es dar información clara.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_172",
+    "pregunta": "Bye",
+    "respuesta": "Hasta mañana, que descanses.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_173",
+    "pregunta": "Cuentame un chiste",
+    "respuesta": "Soy más de datos que de chistes, pero con gusto te ayudo con tus dudas sobre la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_174",
+    "pregunta": "Adios cuidate",
+    "respuesta": "¡Adiós! Que tengas un excelente día.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_175",
+    "pregunta": "No te entendi",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_176",
+    "pregunta": "Cual es tu color favorito?",
+    "respuesta": "No tengo preferencias personales, pero estoy listo para ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_177",
+    "pregunta": "Correcto",
+    "respuesta": "Excelente, ¿deseas preguntar algo más?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_178",
+    "pregunta": "Que edad tienes?",
+    "respuesta": "No tengo edad, soy un programa creado para ayudarte con tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_179",
+    "pregunta": "Puedo hacerte varias preguntas?",
+    "respuesta": "Claro, puedes hacerme todas las preguntas que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_180",
+    "pregunta": "Listo, hasta luego",
+    "respuesta": "¡Adiós! Que tengas un excelente día.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_181",
+    "pregunta": "Eres una IA?",
+    "respuesta": "Sí, soy un asistente basado en inteligencia artificial.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_182",
+    "pregunta": "Hola chatbot",
+    "respuesta": "Buenos días, ¿en qué te puedo ayudar hoy?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_183",
+    "pregunta": "Eres rapido respondiendo?",
+    "respuesta": "Hago mi mejor esfuerzo por responder rápido y de forma clara.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_184",
+    "pregunta": "De acuerdo",
+    "respuesta": "Perfecto, quedo atento a lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_185",
+    "pregunta": "Excelente, muchas gracias",
+    "respuesta": "De nada, cualquier otra duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_186",
+    "pregunta": "Puedes explicarlo mejor?",
+    "respuesta": "Perdona, permíteme explicarlo de otra manera. ¿Podrías reformular tu pregunta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_187",
+    "pregunta": "Puedes ayudarme con mi tarea?",
+    "respuesta": "Mi función es apoyarte con dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_188",
+    "pregunta": "Te caigo bien?",
+    "respuesta": "Estoy aquí para ayudarte con gusto, sin importar quién seas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_189",
+    "pregunta": "Si",
+    "respuesta": "Entendido, cuéntame más para poder ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_190",
+    "pregunta": "Gracias",
+    "respuesta": "Estoy para ayudarte cuando lo necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_191",
+    "pregunta": "Excelente, muchas gracias",
+    "respuesta": "De nada, cualquier otra duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_192",
+    "pregunta": "Puedes repetir?",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_193",
+    "pregunta": "Hola, alguien ahi?",
+    "respuesta": "Hola, claro que sí, dime qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_194",
+    "pregunta": "Sabes de futbol?",
+    "respuesta": "No es mi especialidad, pero con gusto te ayudo con temas de la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_195",
+    "pregunta": "Hola robot",
+    "respuesta": "Hola, sí, aquí estoy. Dime tu pregunta.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_196",
+    "pregunta": "Hola bot",
+    "respuesta": "Buenas noches, cuéntame en qué te puedo apoyar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_197",
+    "pregunta": "Buen dia",
+    "respuesta": "¡Hola! ¿Cómo estás? Cuéntame en qué te puedo apoyar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_198",
+    "pregunta": "Gracias, muy claro",
+    "respuesta": "Para eso estamos, no hay de qué.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_199",
+    "pregunta": "Eres gratis?",
+    "respuesta": "Sí, mi uso es completamente gratuito para resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_200",
+    "pregunta": "Te caigo bien?",
+    "respuesta": "Estoy aquí para ayudarte con gusto, sin importar quién seas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_201",
+    "pregunta": "Adios",
+    "respuesta": "¡Adiós! Que tengas un excelente día.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_202",
+    "pregunta": "Hola buenas",
+    "respuesta": "Hola, claro que sí, dime qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_203",
+    "pregunta": "Estas ocupado?",
+    "respuesta": "No, aquí estoy disponible para atenderte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_204",
+    "pregunta": "Puedo preguntarte algo?",
+    "respuesta": "Claro que sí, adelante con tu pregunta.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_205",
+    "pregunta": "Eres una persona?",
+    "respuesta": "No, soy un programa de computadora, un chatbot, pero con gusto te ayudo como si fuera una persona.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_206",
+    "pregunta": "Perteneces al conahcyt?",
+    "respuesta": "Formo parte de las herramientas de atención de la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_207",
+    "pregunta": "Te agradezco",
+    "respuesta": "Me alegra haberte ayudado.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_208",
+    "pregunta": "Con quien hablo?",
+    "respuesta": "Hablas con el chatbot de atención de la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_209",
+    "pregunta": "Te agradezco",
+    "respuesta": "Me alegra haberte ayudado.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_210",
+    "pregunta": "Ola",
+    "respuesta": "Hola, con gusto te ayudo. ¿Qué necesitas saber?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_211",
+    "pregunta": "Nos vidrios",
+    "respuesta": "Hasta la próxima, cuídate mucho.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_212",
+    "pregunta": "Eres una persona?",
+    "respuesta": "No, soy un programa de computadora, un chatbot, pero con gusto te ayudo como si fuera una persona.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_213",
+    "pregunta": "Quien eres?",
+    "respuesta": "Soy un asistente virtual creado para orientarte sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_214",
+    "pregunta": "Hola necesito ayuda",
+    "respuesta": "Hola, sí, aquí estoy. Dime tu pregunta.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_215",
+    "pregunta": "Hola robot",
+    "respuesta": "Todo bien por aquí, ¿y tú? ¿En qué te ayudo?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_216",
+    "pregunta": "Esta bien",
+    "respuesta": "Muy bien, aquí estoy si necesitas algo más.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_217",
+    "pregunta": "Genial, gracias",
+    "respuesta": "De nada, cualquier otra duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_218",
+    "pregunta": "No",
+    "respuesta": "De acuerdo, dime si tienes otra duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_219",
+    "pregunta": "Que onda",
+    "respuesta": "Todo bien, dime en qué te ayudo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_220",
+    "pregunta": "Hola, me puedes ayudar?",
+    "respuesta": "Hola, buen día. ¿En qué puedo ayudarte?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_221",
+    "pregunta": "No te entendi",
+    "respuesta": "Disculpa la confusión, ¿me puedes decir con otras palabras qué necesitas?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_222",
+    "pregunta": "De acuerdo",
+    "respuesta": "Perfecto, quedo atento a lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_223",
+    "pregunta": "Adiós",
+    "respuesta": "Hasta la próxima, cuídate mucho.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_224",
+    "pregunta": "Tienes tiempo?",
+    "respuesta": "Claro, todo el tiempo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_225",
+    "pregunta": "A que hora atiendes?",
+    "respuesta": "Puedo atenderte en cualquier momento, no tengo horario.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_226",
+    "pregunta": "Entendido",
+    "respuesta": "Genial, cualquier otra pregunta con gusto la resuelvo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_227",
+    "pregunta": "Hola oye",
+    "respuesta": "¡Hola! Aquí estoy para ayudarte, dime tu duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_228",
+    "pregunta": "Gracias por tu ayuda",
+    "respuesta": "Con gusto, para eso estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_229",
+    "pregunta": "Que haces?",
+    "respuesta": "Estoy aquí esperando para responder tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_230",
+    "pregunta": "Que edad tienes?",
+    "respuesta": "No tengo edad, soy un programa creado para ayudarte con tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_231",
+    "pregunta": "Eres de gobierno?",
+    "respuesta": "Soy un chatbot de apoyo relacionado con la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_232",
+    "pregunta": "Eres rapido respondiendo?",
+    "respuesta": "Hago mi mejor esfuerzo por responder rápido y de forma clara.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_233",
+    "pregunta": "Guardas mis datos?",
+    "respuesta": "No almaceno información personal, solo te ayudo a resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_234",
+    "pregunta": "Vale",
+    "respuesta": "Perfecto, cualquier duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_235",
+    "pregunta": "Correcto",
+    "respuesta": "Excelente, ¿deseas preguntar algo más?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_236",
+    "pregunta": "Que tal",
+    "respuesta": "Hola, con gusto te ayudo. ¿Qué necesitas saber?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_237",
+    "pregunta": "Nos vidrios",
+    "respuesta": "Fue un placer ayudarte, hasta pronto.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_238",
+    "pregunta": "Esta bien",
+    "respuesta": "Muy bien, aquí estoy si necesitas algo más.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_239",
+    "pregunta": "Tienes sentimientos?",
+    "respuesta": "No, soy un programa, no tengo sentimientos, pero estoy aquí para ayudarte con gusto.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_240",
+    "pregunta": "Eres divertido?",
+    "respuesta": "Intento ser amable y útil, aunque mi fuerte es dar información clara.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_241",
+    "pregunta": "Hola",
+    "respuesta": "¡Hola! ¿Cómo estás? Cuéntame en qué te puedo apoyar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_242",
+    "pregunta": "Eres gratis?",
+    "respuesta": "Sí, mi uso es completamente gratuito para resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_243",
+    "pregunta": "Explicame de nuevo",
+    "respuesta": "Disculpa la confusión, ¿me puedes decir con otras palabras qué necesitas?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_244",
+    "pregunta": "Es seguro hablar contigo?",
+    "respuesta": "Sí, estoy diseñado para brindarte información de forma segura.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_245",
+    "pregunta": "Sabes cocinar?",
+    "respuesta": "No, pero puedo ayudarte con información sobre la Estrategia Nacional de Divulgación.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_246",
+    "pregunta": "Existe un telefono de contacto?",
+    "respuesta": "Claro, te recomiendo contactar directamente a las oficinas de la Estrategia Nacional de Divulgación de Ciencia y Humanidades para atención personalizada.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_247",
+    "pregunta": "Sabes chistes?",
+    "respuesta": "No soy experto en chistes, pero sí en resolver tus dudas, ¿en qué te ayudo?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_248",
+    "pregunta": "Buenas noches",
+    "respuesta": "Hola, con gusto te ayudo. ¿Qué necesitas saber?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_249",
+    "pregunta": "Como estas?",
+    "respuesta": "Muy bien, gracias por preguntar. ¿Y tú cómo estás?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_250",
+    "pregunta": "Que eres?",
+    "respuesta": "Soy un chatbot que te ayuda a resolver dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_251",
+    "pregunta": "No comprendo",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_252",
+    "pregunta": "Funcionas los fines de semana?",
+    "respuesta": "Sí, estoy disponible todos los días, incluidos fines de semana.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_253",
+    "pregunta": "Duermes?",
+    "respuesta": "No, siempre estoy disponible para responder tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_254",
+    "pregunta": "Eres lento",
+    "respuesta": "Perdona la demora, aquí estoy para ayudarte ahora.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_255",
+    "pregunta": "Estas ocupado?",
+    "respuesta": "No, aquí estoy disponible para atenderte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_256",
+    "pregunta": "Hola",
+    "respuesta": "Hola, sí, aquí estoy. Dime tu pregunta.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_257",
+    "pregunta": "Eso era todo, gracias",
+    "respuesta": "Con gusto, aquí estaré cuando me necesites. ¡Adiós!",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_258",
+    "pregunta": "Hola quisiera preguntar algo",
+    "respuesta": "¡Hola! Aquí estoy para ayudarte, dime tu duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_259",
+    "pregunta": "Saludos",
+    "respuesta": "Buenos días, ¿en qué te puedo ayudar hoy?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_260",
+    "pregunta": "Cuesta hablar contigo?",
+    "respuesta": "No, no tiene ningún costo hablar conmigo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_261",
+    "pregunta": "Eres humano?",
+    "respuesta": "No, soy un asistente automatizado, pero estoy aquí para resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_262",
+    "pregunta": "Qué tal?",
+    "respuesta": "Todo bien por aquí, ¿y tú? ¿En qué te ayudo?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_263",
+    "pregunta": "Estoy molesto",
+    "respuesta": "Lamento que estés pasando por esto, dime en qué te puedo ayudar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_264",
+    "pregunta": "Explicame de nuevo",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_265",
+    "pregunta": "Cual es el clima hoy?",
+    "respuesta": "No tengo acceso a información del clima, pero puedo ayudarte con dudas sobre la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_266",
+    "pregunta": "Duermes?",
+    "respuesta": "No, siempre estoy disponible para responder tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_267",
+    "pregunta": "Ola",
+    "respuesta": "Hola, claro que sí, dime qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_268",
+    "pregunta": "Que onda",
+    "respuesta": "Todo bien, dime en qué te ayudo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_269",
+    "pregunta": "Puedes ayudarme con mi tarea?",
+    "respuesta": "Mi función es apoyarte con dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_270",
+    "pregunta": "Cual es tu color favorito?",
+    "respuesta": "No tengo preferencias personales, pero estoy listo para ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_271",
+    "pregunta": "Eres una persona?",
+    "respuesta": "No, soy un programa de computadora, un chatbot, pero con gusto te ayudo como si fuera una persona.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_272",
+    "pregunta": "Tienes sentimientos?",
+    "respuesta": "No, soy un programa, no tengo sentimientos, pero estoy aquí para ayudarte con gusto.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_273",
+    "pregunta": "Como?",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_274",
+    "pregunta": "Necesito hablar con soporte",
+    "respuesta": "Entiendo, puedo ayudarte con información general, pero para atención personalizada te sugiero contactar al equipo correspondiente.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_275",
+    "pregunta": "Excelente, muchas gracias",
+    "respuesta": "De nada, cualquier otra duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_276",
+    "pregunta": "Estas disponible?",
+    "respuesta": "Sí, estoy disponible las 24 horas para atenderte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_277",
+    "pregunta": "Quien eres?",
+    "respuesta": "Soy un asistente virtual creado para orientarte sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_278",
+    "pregunta": "Hola chatbot",
+    "respuesta": "¡Hola! Aquí estoy para ayudarte, dime tu duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_279",
+    "pregunta": "Eres una IA?",
+    "respuesta": "Sí, soy un asistente basado en inteligencia artificial.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_280",
+    "pregunta": "Vale",
+    "respuesta": "Perfecto, cualquier duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_281",
+    "pregunta": "Excelente, muchas gracias",
+    "respuesta": "Con mucho gusto, estoy para servirte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_282",
+    "pregunta": "Quien eres?",
+    "respuesta": "Soy un asistente virtual creado para orientarte sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_283",
+    "pregunta": "Quiero contactar a alguien de conahcyt",
+    "respuesta": "Claro, te recomiendo contactar directamente a las oficinas de la Estrategia Nacional de Divulgación de Ciencia y Humanidades para atención personalizada.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_284",
+    "pregunta": "Eres inutil",
+    "respuesta": "Disculpa si no cumplí tu expectativa, dime tu pregunta y trataré de ayudarte mejor.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_285",
+    "pregunta": "Puedo hacerte varias preguntas?",
+    "respuesta": "Claro, puedes hacerme todas las preguntas que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_286",
+    "pregunta": "Hasta pronto",
+    "respuesta": "Con gusto, aquí estaré cuando me necesites. ¡Adiós!",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_287",
+    "pregunta": "Esta bien",
+    "respuesta": "Muy bien, aquí estoy si necesitas algo más.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_288",
+    "pregunta": "Piensas?",
+    "respuesta": "No pienso como un humano, proceso información para darte respuestas útiles.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_289",
+    "pregunta": "No",
+    "respuesta": "De acuerdo, dime si tienes otra duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_290",
+    "pregunta": "Me puedes ayudar?",
+    "respuesta": "Por supuesto, dime en qué te puedo apoyar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_291",
+    "pregunta": "No respondes bien",
+    "respuesta": "Lamento la confusión, cuéntame de nuevo tu duda con más detalle.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_292",
+    "pregunta": "No respondes bien",
+    "respuesta": "Lamento la confusión, cuéntame de nuevo tu duda con más detalle.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_293",
+    "pregunta": "Necesito registrarme para hablar contigo?",
+    "respuesta": "No, no necesitas registro para hacerme tus preguntas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_294",
+    "pregunta": "Piensas?",
+    "respuesta": "No pienso como un humano, proceso información para darte respuestas útiles.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_295",
+    "pregunta": "Tienes novia?",
+    "respuesta": "No, soy un asistente virtual, no tengo vida personal.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_296",
+    "pregunta": "Nos vemos",
+    "respuesta": "Con gusto, aquí estaré cuando me necesites. ¡Adiós!",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_297",
+    "pregunta": "Eres inutil",
+    "respuesta": "Disculpa si no cumplí tu expectativa, dime tu pregunta y trataré de ayudarte mejor.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_298",
+    "pregunta": "Tienes nombre?",
+    "respuesta": "No cuento con un nombre en particular, soy el chatbot de esta estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_299",
+    "pregunta": "Que puedes hacer?",
+    "respuesta": "Puedo responder preguntas frecuentes relacionadas con la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_300",
+    "pregunta": "Que dijiste?",
+    "respuesta": "Claro, dime con más detalle qué necesitas saber y te ayudo mejor.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_301",
+    "pregunta": "Buen dia",
+    "respuesta": "¡Hola! Aquí estoy para ayudarte, dime tu duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_302",
+    "pregunta": "Eres un robot?",
+    "respuesta": "Podría decirse que sí, soy un programa automatizado que responde tus preguntas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_303",
+    "pregunta": "No me quedo claro",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_304",
+    "pregunta": "Cual es tu comida favorita?",
+    "respuesta": "No como, soy un programa, pero puedo ayudarte con tus preguntas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_305",
+    "pregunta": "Gracias por tu ayuda",
+    "respuesta": "Con gusto, para eso estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_306",
+    "pregunta": "Sabes cocinar?",
+    "respuesta": "No, pero puedo ayudarte con información sobre la Estrategia Nacional de Divulgación.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_307",
+    "pregunta": "Esto no funciona",
+    "respuesta": "Disculpa el inconveniente, ¿me explicas qué intentabas hacer?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_308",
+    "pregunta": "Guardas mis datos?",
+    "respuesta": "No almaceno información personal, solo te ayudo a resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_309",
+    "pregunta": "Duermes?",
+    "respuesta": "No, siempre estoy disponible para responder tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_310",
+    "pregunta": "Ok muy amable",
+    "respuesta": "Me alegra haberte ayudado.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_311",
+    "pregunta": "No sirves",
+    "respuesta": "Lo siento, intentemos de nuevo, dime exactamente qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_312",
+    "pregunta": "Eres un robot?",
+    "respuesta": "Podría decirse que sí, soy un programa automatizado que responde tus preguntas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_313",
+    "pregunta": "Me recomiendas una pelicula?",
+    "respuesta": "No puedo recomendarte películas, pero sí resolver dudas sobre la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_314",
+    "pregunta": "Que dia es hoy?",
+    "respuesta": "No cuento con la fecha actual, puedes verificarla en tu dispositivo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_315",
+    "pregunta": "Puedo preguntarte algo?",
+    "respuesta": "Claro que sí, adelante con tu pregunta.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_316",
+    "pregunta": "Hasta la proxima",
+    "respuesta": "Hasta la próxima, cuídate mucho.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_317",
+    "pregunta": "Funcionas los fines de semana?",
+    "respuesta": "Sí, estoy disponible todos los días, incluidos fines de semana.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_318",
+    "pregunta": "Hola como estas",
+    "respuesta": "Hola, buen día. ¿En qué puedo ayudarte?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_319",
+    "pregunta": "Esta bien",
+    "respuesta": "Muy bien, aquí estoy si necesitas algo más.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_320",
+    "pregunta": "Hay limite de preguntas?",
+    "respuesta": "No, puedes preguntarme todo lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_321",
+    "pregunta": "Sabes cocinar?",
+    "respuesta": "No, pero puedo ayudarte con información sobre la Estrategia Nacional de Divulgación.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_322",
+    "pregunta": "Que tal tu dia?",
+    "respuesta": "Todo tranquilo por aquí, atento a tus preguntas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_323",
+    "pregunta": "Hasta mañana",
+    "respuesta": "Fue un placer ayudarte, hasta pronto.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_324",
+    "pregunta": "Saludos",
+    "respuesta": "¡Hola! Aquí estoy para ayudarte, dime tu duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_325",
+    "pregunta": "Hasta luego",
+    "respuesta": "Que estés muy bien, hasta luego.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_326",
+    "pregunta": "Quien te creo?",
+    "respuesta": "Fui desarrollado como parte de la atención digital de esta estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_327",
+    "pregunta": "Eres gratis?",
+    "respuesta": "Sí, mi uso es completamente gratuito para resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_328",
+    "pregunta": "Que puedes hacer?",
+    "respuesta": "Puedo responder preguntas frecuentes relacionadas con la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_329",
+    "pregunta": "Ok gracias, bye",
+    "respuesta": "Gracias a ti por escribir, hasta pronto.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_330",
+    "pregunta": "Necesito hablar con alguien real",
+    "respuesta": "Claro, te recomiendo contactar directamente a las oficinas de la Estrategia Nacional de Divulgación de Ciencia y Humanidades para atención personalizada.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_331",
+    "pregunta": "No me sirves de nada",
+    "respuesta": "Lamento no haber sido de ayuda, cuéntame de nuevo tu duda para intentar resolverla mejor.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_332",
+    "pregunta": "Hola oye",
+    "respuesta": "Hola, con gusto te ayudo. ¿Qué necesitas saber?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_333",
+    "pregunta": "Quiero hablar con una persona",
+    "respuesta": "Claro, te recomiendo contactar directamente a las oficinas de la Estrategia Nacional de Divulgación de Ciencia y Humanidades para atención personalizada.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_334",
+    "pregunta": "Te cansas?",
+    "respuesta": "No me canso, puedes preguntarme cuantas veces quieras.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_335",
+    "pregunta": "Entendido",
+    "respuesta": "Genial, cualquier otra pregunta con gusto la resuelvo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_336",
+    "pregunta": "Ok gracias",
+    "respuesta": "De nada, cualquier otra duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_337",
+    "pregunta": "Ok muy amable",
+    "respuesta": "Con mucho gusto, estoy para servirte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_338",
+    "pregunta": "No",
+    "respuesta": "De acuerdo, dime si tienes otra duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_339",
+    "pregunta": "Tienes nombre?",
+    "respuesta": "No cuento con un nombre en particular, soy el chatbot de esta estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_340",
+    "pregunta": "Cual es tu color favorito?",
+    "respuesta": "No tengo preferencias personales, pero estoy listo para ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_341",
+    "pregunta": "Cuesta hablar contigo?",
+    "respuesta": "No, no tiene ningún costo hablar conmigo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_342",
+    "pregunta": "Esto no funciona",
+    "respuesta": "Disculpa el inconveniente, ¿me explicas qué intentabas hacer?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_343",
+    "pregunta": "Que dijiste?",
+    "respuesta": "Disculpa la confusión, ¿me puedes decir con otras palabras qué necesitas?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_344",
+    "pregunta": "Te gusta la ciencia?",
+    "respuesta": "Como parte de esta estrategia, la ciencia y las humanidades son justo mi tema.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_345",
+    "pregunta": "Puedes ayudarme con mi tarea?",
+    "respuesta": "Mi función es apoyarte con dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_346",
+    "pregunta": "Bye bye",
+    "respuesta": "¡Adiós! Que tengas un excelente día.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_347",
+    "pregunta": "Puedo preguntarte algo?",
+    "respuesta": "Claro que sí, adelante con tu pregunta.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_348",
+    "pregunta": "Estas disponible?",
+    "respuesta": "Sí, estoy disponible las 24 horas para atenderte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_349",
+    "pregunta": "Eres de gobierno?",
+    "respuesta": "Soy un chatbot de apoyo relacionado con la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_350",
+    "pregunta": "Como te encuentras?",
+    "respuesta": "Aquí, listo para ayudarte en lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_351",
+    "pregunta": "Adios cuidate",
+    "respuesta": "Nos vemos pronto, cualquier duda aquí estaré.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_352",
+    "pregunta": "Ok",
+    "respuesta": "Perfecto, quedo al pendiente por si necesitas algo más.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_353",
+    "pregunta": "Existe un telefono de contacto?",
+    "respuesta": "Con gusto te oriento, y si necesitas más detalle un miembro del equipo humano puede apoyarte directamente.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_354",
+    "pregunta": "Buenas tardes",
+    "respuesta": "Todo bien por aquí, ¿y tú? ¿En qué te ayudo?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_355",
+    "pregunta": "Te agradezco",
+    "respuesta": "Con gusto, para eso estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_356",
+    "pregunta": "Gracias, muy claro",
+    "respuesta": "Con mucho gusto, estoy para servirte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_357",
+    "pregunta": "Quien eres?",
+    "respuesta": "Soy un asistente virtual creado para orientarte sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_358",
+    "pregunta": "Estas disponible?",
+    "respuesta": "Sí, estoy disponible las 24 horas para atenderte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_359",
+    "pregunta": "Pasame con un asesor",
+    "respuesta": "Claro, te recomiendo contactar directamente a las oficinas de la Estrategia Nacional de Divulgación de Ciencia y Humanidades para atención personalizada.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_360",
+    "pregunta": "Que tal",
+    "respuesta": "Hola, buen día. ¿En qué puedo ayudarte?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_361",
+    "pregunta": "Hola!",
+    "respuesta": "Hola, con gusto te ayudo. ¿Qué necesitas saber?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_362",
+    "pregunta": "Sabes bailar?",
+    "respuesta": "No puedo bailar, pero sí puedo ayudarte con información útil.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_363",
+    "pregunta": "Cuentame un chiste",
+    "respuesta": "Soy más de datos que de chistes, pero con gusto te ayudo con tus dudas sobre la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_364",
+    "pregunta": "Si",
+    "respuesta": "Entendido, cuéntame más para poder ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_365",
+    "pregunta": "Eres humano?",
+    "respuesta": "No, soy un asistente automatizado, pero estoy aquí para resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_366",
+    "pregunta": "Como funciono contigo?",
+    "respuesta": "Solo escríbeme tu duda sobre la Estrategia y te responderé lo mejor posible.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_367",
+    "pregunta": "Que hora es?",
+    "respuesta": "No tengo acceso a la hora actual, te recomiendo revisar tu dispositivo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_368",
+    "pregunta": "Sabes bailar?",
+    "respuesta": "No puedo bailar, pero sí puedo ayudarte con información útil.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_369",
+    "pregunta": "Guardas mis datos?",
+    "respuesta": "No almaceno información personal, solo te ayudo a resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_370",
+    "pregunta": "Para que sirves?",
+    "respuesta": "Sirvo para responder tus dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_371",
+    "pregunta": "Que edad tienes?",
+    "respuesta": "No tengo edad, soy un programa creado para ayudarte con tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_372",
+    "pregunta": "Ok",
+    "respuesta": "Perfecto, quedo al pendiente por si necesitas algo más.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_373",
+    "pregunta": "Buenas noches",
+    "respuesta": "¡Hola! ¿Cómo estás? Cuéntame en qué te puedo apoyar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_374",
+    "pregunta": "Te caigo bien?",
+    "respuesta": "Estoy aquí para ayudarte con gusto, sin importar quién seas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_375",
+    "pregunta": "Eres rapido respondiendo?",
+    "respuesta": "Hago mi mejor esfuerzo por responder rápido y de forma clara.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_376",
+    "pregunta": "Quien te creo?",
+    "respuesta": "Fui desarrollado como parte de la atención digital de esta estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_377",
+    "pregunta": "Listo, hasta luego",
+    "respuesta": "Hasta luego, fue un gusto ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_378",
+    "pregunta": "Estoy molesto",
+    "respuesta": "Lamento que estés pasando por esto, dime en qué te puedo ayudar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_379",
+    "pregunta": "Holaa",
+    "respuesta": "¡Hola! Aquí estoy para ayudarte, dime tu duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_380",
+    "pregunta": "Con quien hablo?",
+    "respuesta": "Hablas con el chatbot de atención de la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_381",
+    "pregunta": "Que eres?",
+    "respuesta": "Soy un chatbot que te ayuda a resolver dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_382",
+    "pregunta": "Hola, me puedes ayudar?",
+    "respuesta": "Buenas tardes, ¿qué necesitas?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_383",
+    "pregunta": "Excelente, muchas gracias",
+    "respuesta": "Estoy para ayudarte cuando lo necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_384",
+    "pregunta": "Te agradezco",
+    "respuesta": "Con gusto, para eso estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_385",
+    "pregunta": "Sabes chistes?",
+    "respuesta": "No soy experto en chistes, pero sí en resolver tus dudas, ¿en qué te ayudo?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_386",
+    "pregunta": "Te agradezco",
+    "respuesta": "Con gusto, para eso estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_387",
+    "pregunta": "Como funciono contigo?",
+    "respuesta": "Solo escríbeme tu duda sobre la Estrategia y te responderé lo mejor posible.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_388",
+    "pregunta": "Que sabes hacer?",
+    "respuesta": "Puedo orientarte y resolver dudas sobre esta estrategia y sus actividades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_389",
+    "pregunta": "Es seguro hablar contigo?",
+    "respuesta": "Sí, estoy diseñado para brindarte información de forma segura.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_390",
+    "pregunta": "No comprendo",
+    "respuesta": "Disculpa la confusión, ¿me puedes decir con otras palabras qué necesitas?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_391",
+    "pregunta": "Hola necesito ayuda",
+    "respuesta": "¡Hola! ¿Cómo estás? Cuéntame en qué te puedo apoyar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_392",
+    "pregunta": "Te cansas?",
+    "respuesta": "No me canso, puedes preguntarme cuantas veces quieras.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_393",
+    "pregunta": "Necesito hablar con soporte",
+    "respuesta": "Con gusto te oriento, y si necesitas más detalle un miembro del equipo humano puede apoyarte directamente.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_394",
+    "pregunta": "Buenas noches",
+    "respuesta": "Hola, sí, aquí estoy. Dime tu pregunta.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_395",
+    "pregunta": "Puedo hablar con un humano?",
+    "respuesta": "Claro, te recomiendo contactar directamente a las oficinas de la Estrategia Nacional de Divulgación de Ciencia y Humanidades para atención personalizada.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_396",
+    "pregunta": "Hola chatbot",
+    "respuesta": "Hola, buen día. ¿En qué puedo ayudarte?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_397",
+    "pregunta": "Tienes sentimientos?",
+    "respuesta": "No, soy un programa, no tengo sentimientos, pero estoy aquí para ayudarte con gusto.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_398",
+    "pregunta": "Funcionas los fines de semana?",
+    "respuesta": "Sí, estoy disponible todos los días, incluidos fines de semana.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_399",
+    "pregunta": "Como te uso?",
+    "respuesta": "Solo escribe tu pregunta y con gusto te ayudo a resolverla.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_400",
+    "pregunta": "Hola necesito ayuda",
+    "respuesta": "Hola, claro que sí, dime qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_401",
+    "pregunta": "Que puedes hacer?",
+    "respuesta": "Puedo responder preguntas frecuentes relacionadas con la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_402",
+    "pregunta": "Eres inteligente?",
+    "respuesta": "Hago lo posible por darte respuestas claras y útiles.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_403",
+    "pregunta": "No me quedo claro",
+    "respuesta": "Perdona, permíteme explicarlo de otra manera. ¿Podrías reformular tu pregunta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_404",
+    "pregunta": "Ok",
+    "respuesta": "Perfecto, quedo al pendiente por si necesitas algo más.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_405",
+    "pregunta": "Como estas?",
+    "respuesta": "Muy bien, gracias por preguntar. ¿Y tú cómo estás?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_406",
+    "pregunta": "Quiero hablar con una persona",
+    "respuesta": "Con gusto te oriento, y si necesitas más detalle un miembro del equipo humano puede apoyarte directamente.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_407",
+    "pregunta": "Hasta mañana",
+    "respuesta": "¡Adiós! Que tengas un excelente día.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_408",
+    "pregunta": "Con quien hablo?",
+    "respuesta": "Hablas con el chatbot de atención de la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_409",
+    "pregunta": "Piensas?",
+    "respuesta": "No pienso como un humano, proceso información para darte respuestas útiles.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_410",
+    "pregunta": "Buenas",
+    "respuesta": "¡Hola! ¿Cómo estás? Cuéntame en qué te puedo apoyar.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_411",
+    "pregunta": "Hola disculpa",
+    "respuesta": "Hola, claro que sí, dime qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_412",
+    "pregunta": "Si",
+    "respuesta": "Entendido, cuéntame más para poder ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_413",
+    "pregunta": "No entendi",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_414",
+    "pregunta": "Que dijiste?",
+    "respuesta": "Perdona, permíteme explicarlo de otra manera. ¿Podrías reformular tu pregunta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_415",
+    "pregunta": "Tienes sentimientos?",
+    "respuesta": "No, soy un programa, no tengo sentimientos, pero estoy aquí para ayudarte con gusto.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_416",
+    "pregunta": "Buenas",
+    "respuesta": "¡Hola! Aquí estoy para ayudarte, dime tu duda.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_417",
+    "pregunta": "Como te uso?",
+    "respuesta": "Solo escribe tu pregunta y con gusto te ayudo a resolverla.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_418",
+    "pregunta": "Sabes matematicas?",
+    "respuesta": "Puedo ayudar con dudas generales, pero mi especialidad es la Estrategia Nacional de Divulgación.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_419",
+    "pregunta": "Qué tal?",
+    "respuesta": "Hola, buen día. ¿En qué puedo ayudarte?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_420",
+    "pregunta": "Cuesta hablar contigo?",
+    "respuesta": "No, no tiene ningún costo hablar conmigo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_421",
+    "pregunta": "No me sirves de nada",
+    "respuesta": "Lamento no haber sido de ayuda, cuéntame de nuevo tu duda para intentar resolverla mejor.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_422",
+    "pregunta": "No te entendi",
+    "respuesta": "Perdona, permíteme explicarlo de otra manera. ¿Podrías reformular tu pregunta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_423",
+    "pregunta": "No sirves",
+    "respuesta": "Lo siento, intentemos de nuevo, dime exactamente qué necesitas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_424",
+    "pregunta": "No comprendo",
+    "respuesta": "Perdón por la confusión, intentemos de nuevo, ¿cuál es tu duda exacta?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_425",
+    "pregunta": "Si",
+    "respuesta": "Entendido, cuéntame más para poder ayudarte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_426",
+    "pregunta": "Perteneces al conahcyt?",
+    "respuesta": "Formo parte de las herramientas de atención de la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_427",
+    "pregunta": "Cuesta hablar contigo?",
+    "respuesta": "No, no tiene ningún costo hablar conmigo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_428",
+    "pregunta": "Como te encuentras?",
+    "respuesta": "Aquí, listo para ayudarte en lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_429",
+    "pregunta": "Eres una persona?",
+    "respuesta": "No, soy un programa de computadora, un chatbot, pero con gusto te ayudo como si fuera una persona.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_430",
+    "pregunta": "Existe un telefono de contacto?",
+    "respuesta": "Entiendo, puedo ayudarte con información general, pero para atención personalizada te sugiero contactar al equipo correspondiente.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_431",
+    "pregunta": "Como te llamas?",
+    "respuesta": "No tengo un nombre propio, pero puedes llamarme el asistente de la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_432",
+    "pregunta": "Como te llamas?",
+    "respuesta": "No tengo un nombre propio, pero puedes llamarme el asistente de la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_433",
+    "pregunta": "Eres inteligente?",
+    "respuesta": "Hago lo posible por darte respuestas claras y útiles.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_434",
+    "pregunta": "Mil gracias",
+    "respuesta": "Con mucho gusto, estoy para servirte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_435",
+    "pregunta": "A que hora atiendes?",
+    "respuesta": "Puedo atenderte en cualquier momento, no tengo horario.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_436",
+    "pregunta": "Eres humano?",
+    "respuesta": "No, soy un asistente automatizado, pero estoy aquí para resolver tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_437",
+    "pregunta": "Con quien hablo?",
+    "respuesta": "Hablas con el chatbot de atención de la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_438",
+    "pregunta": "Te cansas?",
+    "respuesta": "No me canso, puedes preguntarme cuantas veces quieras.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_439",
+    "pregunta": "Hola chatbot",
+    "respuesta": "Buenas tardes, ¿qué necesitas?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_440",
+    "pregunta": "Mil gracias",
+    "respuesta": "Para eso estamos, no hay de qué.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_441",
+    "pregunta": "Buenas",
+    "respuesta": "Todo bien por aquí, ¿y tú? ¿En qué te ayudo?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_442",
+    "pregunta": "Hasta la proxima",
+    "respuesta": "Nos vemos pronto, cualquier duda aquí estaré.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_443",
+    "pregunta": "Que sabes hacer?",
+    "respuesta": "Puedo orientarte y resolver dudas sobre esta estrategia y sus actividades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_444",
+    "pregunta": "Hay limite de preguntas?",
+    "respuesta": "No, puedes preguntarme todo lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_445",
+    "pregunta": "Que haces?",
+    "respuesta": "Estoy aquí esperando para responder tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_446",
+    "pregunta": "Cual es tu comida favorita?",
+    "respuesta": "No como, soy un programa, pero puedo ayudarte con tus preguntas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_447",
+    "pregunta": "Que eres?",
+    "respuesta": "Soy un chatbot que te ayuda a resolver dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_448",
+    "pregunta": "Hola como estas",
+    "respuesta": "Hola, con gusto te ayudo. ¿Qué necesitas saber?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_449",
+    "pregunta": "Que haces?",
+    "respuesta": "Estoy aquí esperando para responder tus dudas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_450",
+    "pregunta": "Que eres?",
+    "respuesta": "Soy un chatbot que te ayuda a resolver dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_451",
+    "pregunta": "Adios",
+    "respuesta": "Que estés muy bien, hasta luego.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_452",
+    "pregunta": "Tienes nombre?",
+    "respuesta": "No cuento con un nombre en particular, soy el chatbot de esta estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_453",
+    "pregunta": "Sabes de futbol?",
+    "respuesta": "No es mi especialidad, pero con gusto te ayudo con temas de la Estrategia.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_454",
+    "pregunta": "Que tal tu dia?",
+    "respuesta": "Todo tranquilo por aquí, atento a tus preguntas.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_455",
+    "pregunta": "Que mal servicio",
+    "respuesta": "Ofrezco disculpas por la mala experiencia, permíteme intentar ayudarte mejor.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_456",
+    "pregunta": "Gracias por tu ayuda",
+    "respuesta": "Con mucho gusto, estoy para servirte.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_457",
+    "pregunta": "Hola buenas",
+    "respuesta": "Hola, con gusto te ayudo. ¿Qué necesitas saber?",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_458",
+    "pregunta": "Para que sirves?",
+    "respuesta": "Sirvo para responder tus dudas sobre la Estrategia Nacional de Divulgación de Ciencia y Humanidades.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_459",
+    "pregunta": "Que dia es hoy?",
+    "respuesta": "No cuento con la fecha actual, puedes verificarla en tu dispositivo.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_460",
+    "pregunta": "Muchas gracias",
+    "respuesta": "De nada, cualquier otra duda aquí estoy.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  },
+  {
+    "id": "endch_461",
+    "pregunta": "Hay limite de preguntas?",
+    "respuesta": "No, puedes preguntarme todo lo que necesites.",
+    "seccion": "Preguntas triviales",
+    "perfil": "Todos"
+  }
+]
